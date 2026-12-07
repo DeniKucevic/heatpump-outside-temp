@@ -1,13 +1,12 @@
 [project]
 name = "heatpump-api"
 version = "0.1.0"
-description = "Add your description here"
+description = "Public API for outdoor temperatures measured by a heat pump"
 readme = "README.md"
 requires-python = ">=3.13"
-dependencies = []
-
-[project.scripts]
-heatpump-api = "heatpump_api:main"
+dependencies = [
+    "fastapi[standard]>=0.165.2",
+]
 
 [build-system]
 requires = ["uv_build>=0.12.11,<0.13.0"]
@@ -18,3 +17,6 @@ dev = [
     "pytest>=9.2.0",
     "ruff>=0.17.6",
 ]
+
+[tool.fastapi]
+entrypoint = "heatpump_api.api:app"

@@ -1,2 +1,1 @@
-def main() -> None:
-    print("Hello from heatpump-api!")
+"""Public API for outdoor temperatures measured by a heat pump."""
