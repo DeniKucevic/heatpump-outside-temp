@@ -16,7 +16,7 @@ from datetime import date, datetime, time, timedelta
 
 from .models import DayHourly, DaySummary, HourSummary, Reading, Stats
 
-DB_PATH = os.environ.get("HISTORY_DB", "data/history-copy.db")
+DB_PATH = os.environ.get("HISTORY_DB", "data/outdoor.db")
 
 # SQL expression that turns `ts` into a local calendar day, e.g. '2026-12-05'
 LOCAL_DAY = "date(ts, 'unixepoch', 'localtime')"

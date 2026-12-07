@@ -12,7 +12,8 @@ uv run fastapi dev
 
 Then open http://127.0.0.1:8000/docs for the interactive documentation.
 
-The API reads a SQLite database. By default it uses `data/history-copy.db`;
+The API reads a SQLite database. By default it uses `data/outdoor.db`, which is included in the repo
+(timestamps and outdoor temperatures only);
 set `HISTORY_DB` to use another file:
 
 ```bash

@@ -8,4 +8,6 @@ wheels/
 
 # Virtual environments
 .venv
-data/
+# Local data is private; only the outdoor-only database is committed
+data/*
+!data/outdoor.db
